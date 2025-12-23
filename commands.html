@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ZeroStar Commands</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/commands.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-left">ZEROSTAR</div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">HOME</a>
+      <a class="active">COMMANDS</a>
+    </nav>
+
+    <!-- MENU BUTTON (PHONE / TAB) -->
+    <div class="menu-btn" id="menuBtn">☰</div>
+  </header>
+
+  <!-- COMMANDS -->
+  <main class="cmd-container">
+    <h1>Command List</h1>
+
+    <div class="cmd-list">
+
+      <div class="cmd" data-copy="/8ball">
+        <span class="cmd-name">/8ball</span>
+        <span class="cmd-desc">Ask the magic 8ball a question</span>
+      </div>
+
+      <div class="cmd" data-copy="/help">
+        <span class="cmd-name">/help</span>
+        <span class="cmd-desc">Show help menu</span>
+      </div>
+
+      <div class="cmd" data-copy="/invite">
+        <span class="cmd-name">/invite</span>
+        <span class="cmd-desc">Get bot invite link</span>
+      </div>
+
+      <div class="cmd" data-copy="/premium">
+        <span class="cmd-name">/premium</span>
+        <span class="cmd-desc">Check premium features</span>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- JS -->
+  <script src="js/commands.js"></script>
+</body>
+</html>

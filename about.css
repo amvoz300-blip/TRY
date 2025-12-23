@@ -1,0 +1,204 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= SCROLL LOCK ================= */
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ================= BASE ================= */
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 64px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #070707;
+  border-bottom: 1px solid rgba(138,108,255,0.25);
+  z-index: 10;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo {
+  width: 22px;
+}
+
+.nav-title {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-links a {
+  margin-left: 18px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #bdbdbd;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #fff;
+}
+
+/* ================= MAIN FEATURES ================= */
+.features {
+  max-width: 1280px;              /* more space like AniGame */
+  margin: auto;
+  padding: 110px 20px 40px;
+}
+
+/* ================= FEATURE BLOCK ================= */
+.feature {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  padding: 60px 40px;
+  margin-bottom: 70px;
+  border-radius: 14px;
+
+  /* divider line */
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+
+  transition:
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* IMAGE */
+.feature img {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* TEXT */
+.feature-text {
+  max-width: 500px;
+}
+
+.feature-text h2 {
+  font-size: 26px;
+  margin-bottom: 14px;
+}
+
+.feature-text p {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+.feature-text button {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #8a6cff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: box-shadow 0.25s ease;
+}
+
+.feature-text button:hover {
+  box-shadow:
+    0 0 10px rgba(138,108,255,0.6),
+    0 0 22px rgba(138,108,255,0.9);
+}
+
+/* ================= LEFT / RIGHT ================= */
+.feature.left {
+  flex-direction: row;
+}
+
+.feature.right {
+  flex-direction: row-reverse;
+}
+
+/* ================= DESKTOP HOVER GLOW ================= */
+@media (hover: hover) {
+  .feature:hover {
+    border-bottom-color: rgba(138,108,255,0.5);
+    box-shadow:
+      0 0 18px rgba(138,108,255,0.25),
+      0 0 36px rgba(138,108,255,0.35);
+  }
+}
+
+/* ================= MOBILE TOUCH GLOW ================= */
+@media (hover: none) {
+  .feature:active {
+    border-bottom-color: rgba(138,108,255,0.6);
+    box-shadow:
+      0 0 20px rgba(138,108,255,0.35),
+      0 0 40px rgba(138,108,255,0.45);
+  }
+}
+
+/* ================= TRUSTED SECTION ================= */
+.trusted {
+  padding: 90px 20px 40px;
+  border-top: 1px solid #222;
+  text-align: center;
+}
+
+.trusted h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.trusted-logos {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 18px;
+  color: #aaa;
+}
+
+/* ================= MOBILE / TABLET ================= */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .features {
+    padding-top: 90px;
+  }
+
+  .feature,
+  .feature.left,
+  .feature.right {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .feature img {
+    width: 100%;
+  }
+
+  .feature-text {
+    max-width: 100%;
+  }
+}
